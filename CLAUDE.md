@@ -427,9 +427,9 @@ composer test-browser
 
 To update Transformers.js: install the exact version with npm, copy its `dist/transformers.min.js`
 (the self-contained build, not `transformers.web*.js`, which has bare imports) and `LICENSE` to
-`dist/vendor/`, update the version in `LICENSE.md`, write the `i` in “Generation” of
+`dist/vendor/`, update the version in `THIRD-PARTY-NOTICES.md`, write the `i` in “Generation” of
 `Mistral3ForConditionalGeneration` as `\u0069` (all occurrences; otherwise GitHub push protection
-reports it as a Mistral API key, see `LICENSE.md`), and run the browser test.
+reports it as a Mistral API key, see `THIRD-PARTY-NOTICES.md`), and run the browser test.
 
 Host project: `ddev craft plugin/install alt-monitor`; after changing `composer.json` run
 `ddev composer update tahadudhiya53/craft-alt-monitor` (this also refreshes other path packages'

@@ -322,6 +322,6 @@ composer test-browser   # the real models in headless Chrome; needs Chrome and n
 
 ## License
 
-MIT. See `LICENSE.md`, which also covers the bundled Transformers.js (Apache 2.0). The models are
+MIT. See `LICENSE.md`. The bundled Transformers.js (Apache 2.0) is covered in `THIRD-PARTY-NOTICES.md`. The models are
 downloaded by each browser, not bundled: Florence-2 (MIT) and Opus-MT by Helsinki-NLP (Apache 2.0;
 English→German CC BY 4.0).
